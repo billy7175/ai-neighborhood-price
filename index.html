@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>AI가 살기 좋다고 한 동네, 실제 집값은?</title>
+<meta name="description" content="GenRank.com AI 추천 동네 순위와 알고살래 실거래가를 한눈에 비교합니다.">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="hero">
+  <p class="eyebrow">GenRank.com 개발 공모전 2027 출품작</p>
+  <h1>AI가 살기 좋다고 한 동네,<br>실제 집값은?</h1>
+  <p class="sub">AI들이 추천한 동네 순위를 가져와, 각 동네의 실제 아파트 실거래가를 바로 확인할 수 있게 연결했어요. 추천은 AI가, 가격은 현실이 말합니다.</p>
+  <div class="meta">
+    <span id="week">측정 주간 불러오는 중…</span>
+    <span>출처: GenRank.com</span>
+    <span>실거래가: 알고살래 (국토교통부 실거래)</span>
+  </div>
+</header>
+
+<main>
+  <section class="insights" id="insights" aria-label="핵심 인사이트"></section>
+
+  <section class="controls">
+    <input id="search" type="search" placeholder="동네 이름 검색 (예: 관악구, 판교)" aria-label="동네 검색">
+    <div class="filters" role="group" aria-label="필터">
+      <button data-filter="all" class="active">전체 TOP 30</button>
+      <button data-filter="up">상승 중</button>
+      <button data-filter="down">하락 중</button>
+      <button data-filter="seoul">서울</button>
+    </div>
+  </section>
+
+  <section id="list" class="list" aria-live="polite"></section>
+  <p id="empty" class="empty" hidden>검색 결과가 없어요.</p>
+
+  <section class="how">
+    <h2>어떻게 읽나요?</h2>
+    <div class="how-grid">
+      <div><strong>점수</strong><p>GenRank.com이 여러 AI 모델의 답변에서 동네가 얼마나 자주, 얼마나 앞에 추천되는지 측정한 값이에요. 높을수록 AI가 강하게 추천한 동네입니다.</p></div>
+      <div><strong>순위 변동</strong><p>지난주 순위와 비교한 변화예요. ▲는 상승, ▼는 하락입니다. AI의 추천도 매주 움직입니다.</p></div>
+      <div><strong>실제 집값</strong><p>각 동네 카드의 버튼을 누르면 알고살래에서 해당 지역 아파트 실거래가·전월세 시세를 지도에서 확인할 수 있어요.</p></div>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <p>순위 데이터 출처: <a href="https://www.genrank.com" target="_blank" rel="noopener">GenRank.com</a> · 실거래가: <a href="https://algosallae.com" target="_blank" rel="noopener">알고살래</a></p>
+  <p class="fine">이 페이지는 GenRank.com API 스냅샷 데이터를 사용합니다. AI 추천 순위는 투자 조언이 아니며, 실제 거래 전에는 반드시 실거래가를 확인하세요.</p>
+</footer>
+<script src="app.js"></script>
+</body>
+</html>
